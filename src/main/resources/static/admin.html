@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    
+<header>
+    <h1>Event Registration Admin</h1>
+    <p>Manage student registrations</p>
+    <button id="logoutButton">Logout</button>
+</header>
+
+
+    <main>
+
+        <section class="dashboard-card">
+            <h2>Total Registrations</h2>
+            <p id="totalRegistrations">0</p>
+        </section>
+
+        <section class="registrations-section">
+
+            <h2>Student Registrations</h2>
+
+            <div class="search-container">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by student name or email"
+                >
+
+                <button onclick="loadRegistrations()">
+                    Refresh
+                </button>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Student Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>College</th>
+                            <th>Department</th>
+                            <th>Year</th>
+                            <th>Event</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="registrationTable">
+                        <!-- Registration records will appear here -->
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="message"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Event Registration Management System</p>
+    </footer>
+
+    <script src="admin.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Event Registration Portal</h1>
+        <p>Register today. Be part of something amazing!</p>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <h2>Student Registration</h2>
+            <p class="subtitle">Fill in your details to register for an event.</p>
+
+            <form id="registrationForm">
+
+                <label for="studentName">Full Name</label>
+                <input type="text" id="studentName" name="studentName"
+                       placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter your phone number" required>
+
+                <label for="collegeName">College Name</label>
+                <input type="text" id="collegeName" name="collegeName"
+                       placeholder="Enter your college name" required>
+
+                <label for="department">Department</label>
+                <select id="department" name="department" required>
+                    <option value="">Select Department</option>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="Information Technology">Information Technology</option>
+                    <option value="AI & ML">AI & ML</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Mechanical">Mechanical</option>
+                </select>
+
+                <label for="yearOfStudy">Year of Study</label>
+                <select id="yearOfStudy" name="yearOfStudy" required>
+                    <option value="">Select Year</option>
+                    <option value="1">First Year</option>
+                    <option value="2">Second Year</option>
+                    <option value="3">Third Year</option>
+                    <option value="4">Fourth Year</option>
+                </select>
+
+                <label for="eventName">Select Event</label>
+                <select id="eventName" name="eventName" required>
+                    <option value="">Choose an Event</option>
+                    <option value="Tech Fest">Tech Fest</option>
+                    <option value="Coding Competition">Coding Competition</option>
+                    <option value="AI Workshop">AI Workshop</option>
+                    <option value="Hackathon">Hackathon</option>
+                </select>
+
+                <button type="submit">Submit Registration</button>
+
+                <p id="message"></p>
+
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>Event Registration Management System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+```
